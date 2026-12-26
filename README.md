@@ -209,7 +209,7 @@ options:
 
 ## Versions
 
-* 0.0.1, initial release.
+* 0.0.1, initial release, 2026-09-25.
 
 
 ## Bot List
